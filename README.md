@@ -1,12 +1,17 @@
 Retail Orders Incremental ETL Pipeline
 Architecture
-CSV Files ↓ Volume (Landing Zone) ↓ Bronze Delta Tables ↓ Silver Delta Tables ↓ Gold Analytics Tables
+CSV Files ↓ Unity Catalog Volume ↓ Bronze Delta Tables ↓ Silver Delta Tables ↓ Gold Analytics Tables
 
-Features
+Technologies
+Databricks
+PySpark
+Delta Lake
 Unity Catalog
 Volumes
-Delta Tables
-PySpark
-Databricks
+SQL
+Medallion Architecture
+Features
+ETL Processing
 Incremental Loads
 MERGE Operations
+Data Quality Checks
