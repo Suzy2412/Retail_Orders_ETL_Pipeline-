@@ -1,0 +1,4 @@
+order_id,customer_id,product_id,quantity,order_date
+O005,C005,P005,2,2026-12-02
+O007,C007,P002,1,2026-12-02
+O008,C008,P001,1,2026-12-02
